@@ -1,7 +1,63 @@
 {
   "fps": 24,
   "totalFrames": 851,
-  "entries": [
+  "chatcut": [
+    {
+      "assetId": "88f70eccb6",
+      "startFrame": 0,
+      "durationFrames": 151,
+      "sourceIn": 6660000
+    },
+    {
+      "assetId": "88f70eccb6",
+      "startFrame": 151,
+      "durationFrames": 102,
+      "sourceIn": 19300000
+    },
+    {
+      "assetId": "153edf81b6",
+      "startFrame": 253,
+      "durationFrames": 35,
+      "sourceIn": 49620000
+    },
+    {
+      "assetId": "153edf81b6",
+      "startFrame": 288,
+      "durationFrames": 65,
+      "sourceIn": 52800000
+    },
+    {
+      "assetId": "153edf81b6",
+      "startFrame": 353,
+      "durationFrames": 52,
+      "sourceIn": 57720000
+    },
+    {
+      "assetId": "de51f09ab6",
+      "startFrame": 405,
+      "durationFrames": 77,
+      "sourceIn": 19500000
+    },
+    {
+      "assetId": "de51f09ab6",
+      "startFrame": 482,
+      "durationFrames": 156,
+      "sourceIn": 99200000
+    },
+    {
+      "assetId": "88f70eccb6",
+      "startFrame": 638,
+      "durationFrames": 155,
+      "sourceIn": 53500000
+    },
+    {
+      "assetId": "de51f09ab6",
+      "startFrame": 793,
+      "durationFrames": 58,
+      "sourceIn": 121100000
+    }
+  ],
+  "palmier": [
     {
       "mediaRef": "0309971F",
       "startFrame": 0,

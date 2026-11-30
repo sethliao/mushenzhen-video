@@ -9,18 +9,18 @@
 | 1 | **ffmpeg / ffprobe** | 抽帧、转码、量画幅、合 mp4 | `ffmpeg -version` | `brew install ffmpeg` |
 | 2 | **Python ≥ 3.8** | 跑 `scripts/edl.py`（仅标准库） | `python3 -V` | 系统自带即可；<3.8 就用 `/Users/seth/.workbuddy/binaries/python/envs/default/bin/python` 并 `export PYTHON=…` |
 | 3 | **Google Chrome** | 把 HTML 片尾渲成帧序列 | `ls "/Applications/Google Chrome.app"` | https://www.google.com/chrome/ |
-| 4 | **Palmier Pro** | 铺片、字幕、导出（本流程的主剪辑器） | App 能打开工程 | https://palmier.pro 装 App 并登录 |
-| 5 | **Palmier MCP** | agent 调剪辑器的通道 | 工具目录里有 `mcp__palmier_pro__*` | 见 §4 |
+| 4 | **ChatCut Desktop** | 铺片、双语字幕、大字、导出（**主剪辑器**） | `ls /Applications/ChatCut.app` | `curl -fsSL https://chatcut.io/install.sh \| sh` |
+| 5 | **ChatCut MCP** | agent 调剪辑器的通道 | 工具目录里有 `mcp__chatcut_desktop__*` | 安装器自动注册；断了跑 `npx --yes @chatcut/cli connect` |
 
 ## 2 · 强烈建议
 
 | # | 东西 | 用途 | 检查 | 安装/配置 |
 |---|---|---|---|---|
 | 6 | **百炼 CLI `bl`** | 云 ASR（对稿）、TTS（旁白） | `bl --version` | `npm i -g bailian-cli` 或官方脚本；然后 `bl auth login` |
-| 7 | **ChatCut Desktop** | 口播精剪 + 双语字幕（重活用它） | `ls /Applications/ChatCut.app` | `curl -fsSL https://chatcut.io/install.sh \| sh`（已装就别重装） |
-| 8 | **ChatCut MCP** | agent 调 ChatCut | 工具目录里有 `mcp__chatcut_desktop__*` | 安装器自动注册；断了跑 `npx --yes @chatcut/cli connect` |
+| 7 | **Palmier Pro**（可选） | 备用剪辑器 | App 能打开工程 | https://palmier.pro |
+| 8 | **Palmier MCP**（可选） | 备用通道 | 工具目录里有 `mcp__palmier_pro__*` | App → Connect |
 | 9 | **yt-dlp** | 下参考片（X/小红书/B站） | `yt-dlp --version` | `brew install yt-dlp` |
-| 10 | **Chakra Petch / IBM Plex Sans** | 品牌字体 | 见 `brand/fonts/` | 仓库已内置；要在剪辑器里用就双击安装 |
+| 10 | **Chakra Petch / IBM Plex Sans** | 品牌字体 | `ls brand/fonts` | 仓库内置；**必须装进系统** ChatCut 才认：`cp brand/fonts/*.ttf ~/Library/Fonts/` |
 
 ## 3 · API key（真正会影响流程的两个）
 

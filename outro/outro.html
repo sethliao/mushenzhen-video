@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>mushenzhen · outro</title>
+<style>
+  @font-face{font-family:"Chakra";src:url("../brand/fonts/ChakraPetch-Regular.ttf");font-weight:400}
+  @font-face{font-family:"Chakra";src:url("../brand/fonts/ChakraPetch-Medium.ttf");font-weight:500}
+  @font-face{font-family:"Chakra";src:url("../brand/fonts/ChakraPetch-SemiBold.ttf");font-weight:600}
+  @font-face{font-family:"Chakra";src:url("../brand/fonts/ChakraPetch-Bold.ttf");font-weight:700}
+  :root{
+    --green:#DFFF2F; --ink:#212121; --white:#FFFFFF; --gray:#ACC0BF;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html,body{width:1080px;height:1920px;overflow:hidden;background:var(--ink)}
+  body{font-family:"Chakra",sans-serif;color:var(--white);-webkit-font-smoothing:antialiased}
+
+  /* ---------- fixed frame ---------- */
+  .frame{position:absolute;inset:0;overflow:hidden}
+
+  /* top-left eyebrow */
+  .eyebrow{
+    position:absolute;left:96px;top:176px;
+    font-size:21px;font-weight:500;letter-spacing:.24em;
+    color:var(--green);text-transform:uppercase;white-space:nowrap;
+  }
+
+  /* logo strips */
+  .logo{
+    position:absolute;left:140px;top:660px;width:800px;height:300px;
+  }
+  .strip{
+    position:absolute;top:0;height:300px;width:100px;overflow:hidden;
+  }
+  .strip i{
+    position:absolute;left:0;top:0;width:800px;height:300px;
+    background-image:url("../brand/logos/logo-green.svg");
+    background-repeat:no-repeat;background-size:800px 300px;
+  }
+
+  /* travelling highlight */
+  .spark{
+    position:absolute;top:648px;left:140px;width:2px;height:324px;
+    background:var(--green);opacity:.9;
+  }
+
+  /* rule + tagline */
+  .rule{position:absolute;left:140px;top:1032px;height:2px;background:var(--green);transform-origin:left center}
+  .tagline{
+    position:absolute;left:140px;top:1074px;
+    font-size:32px;font-weight:500;letter-spacing:.20em;
+    color:var(--white);text-transform:uppercase;white-space:nowrap;
+  }
+
+  /* bottom data block */
+  .dates{position:absolute;left:96px;top:1392px;font-size:46px;font-weight:600;letter-spacing:.06em;white-space:nowrap}
+  .place{position:absolute;left:96px;top:1472px;font-size:23px;font-weight:500;letter-spacing:.22em;color:var(--gray);text-transform:uppercase;white-space:nowrap}
+
+  /* url bar */
+  .bar{position:absolute;left:0;right:0;bottom:0;height:150px;background:var(--green);transform-origin:bottom}
+  .url{
+    position:absolute;left:96px;bottom:38px;font-size:62px;font-weight:700;
+    letter-spacing:.01em;color:var(--ink);
+  }
+  .url span{font-weight:400;opacity:.55}
+
+  /* vertical grid ruler */
+  .ruler{position:absolute;left:96px;top:1128px;width:15px;height:196px;overflow:hidden;background:linear-gradient(to right,rgba(223,255,47,.28) 0 1px,transparent 1px 100%)}
+  .ruler b{position:absolute;left:0;width:14px;height:1px;background:rgba(223,255,47,.55)}
+
+  /* corner motif */
+  .motif{position:absolute;right:96px;top:1456px;display:flex;gap:0}
+  .motif b{display:block;width:26px;height:26px;background:var(--green);margin-left:8px}
+</style>
+</head>
+<body>
+<div class="frame">
+  <div class="eyebrow" id="eyebrow">GARAGE // HUMAN FLOURISHING // FRONTIER FUSION</div>
+
+  <div class="logo" id="logo"></div>
+  <div class="spark" id="spark"></div>
+
+  <div class="rule" id="rule"></div>
+  <div class="tagline" id="tagline">A CITY FOR MAKERS</div>
+
+  <div class="ruler" id="ruler"></div>
+
+  <div class="dates" id="dates">NOV 29 — DEC 18</div>
+  <div class="place" id="place">OCT LOFT C2 · SHENZHEN</div>
+  <div class="motif" id="motif"><b></b><b></b><b></b></div>
+
+  <div class="bar" id="bar"></div>
+  <div class="url" id="url">mushenzhen<span>.xyz</span></div>
+</div>
+
+<script>
+const q = new URLSearchParams(location.search);
+const F = +(q.get('f') || 0);
+const TOTAL = +(q.get('total') || 72);
+
+const clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
+const easeOut=t=>1-Math.pow(1-t,3);
+const easeInOut=t=>t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2;
+const seg=(f,a,b)=>clamp((f-a)/(b-a));
+
+// frame-relative ranges
+const T_LABEL=[0,10], T_LOGO=[4,40], T_RULE=[28,42], T_TAG=[34,48],
+      T_DATE=[44,56], T_PLACE=[48,60], T_MOTIF=[8,16], T_BAR=[52,62], T_URL=[56,66];
+
+// eyebrow
+{
+  const p=easeOut(seg(F,...T_LABEL));
+  eyebrow.style.opacity=p;
+  eyebrow.style.transform=`translateY(${(1-p)*14}px)`;
+}
+
+// logo strips: 8 columns
+{
+  const N=8, CW=100, H=300;
+  const [a,b]=T_LOGO;
+  let frontier=-1;
+  for(let i=0;i<N;i++){
+    const start=a + i*(b-a-8)/N;          // last strip finishes before b
+    const end=start+8;
+    const p=easeOut(seg(F,start,end));
+    if(p>0) frontier=Math.max(frontier,i+p);
+    const el=document.createElement('div');
+    el.className='strip';
+    el.style.left=(i*CW)+'px';
+    const inner=document.createElement('i');
+    inner.style.left=(-i*CW)+'px';
+    inner.style.opacity=p>0?1:0;
+    el.style.clipPath=`inset(${(1-p)*100}% 0 0 0)`;
+    inner.style.transform=`translateY(${(1-p)*26}px)`;
+    el.appendChild(inner);
+    logo.appendChild(el);
+  }
+  // spark follows the frontier
+  if(frontier>=0 && F<b+4){
+    spark.style.left=(140+frontier*100)+'px';
+    spark.style.opacity=0.75*(1-seg(F,b,b+6));
+  } else { spark.style.opacity=0; }
+}
+
+// rule draws left→right
+{
+  const p=easeInOut(seg(F,...T_RULE));
+  rule.style.width=(800*p)+'px';
+  rule.style.opacity=p>0?1:0;
+}
+// tagline
+{
+  const p=easeOut(seg(F,...T_TAG));
+  tagline.style.opacity=p;
+  tagline.style.transform=`translateY(${(1-p)*18}px)`;
+}
+// dates
+{
+  const p=easeOut(seg(F,...T_DATE));
+  dates.style.opacity=p;
+  dates.style.transform=`translateY(${(1-p)*20}px)`;
+}
+// place
+{
+  const p=easeOut(seg(F,...T_PLACE));
+  place.style.opacity=p;
+  place.style.transform=`translateY(${(1-p)*16}px)`;
+}
+// ruler grows
+{
+  const p=easeInOut(seg(F,26,46));
+  ruler.style.height=(196*p)+'px';
+  ruler.style.opacity=p>0?1:0;
+  if(!ruler.childElementCount){
+    for(let i=0;i<8;i++){const b=document.createElement('b');b.style.top=(i*28)+'px';ruler.appendChild(b);}
+  }
+}
+// motif squares pop in
+{
+  const p=easeOut(seg(F,...T_MOTIF));
+  motif.style.opacity=p;
+  motif.style.transform=`translateX(${(1-p)*24}px)`;
+}
+// green bar
+{
+  const p=easeInOut(seg(F,...T_BAR));
+  bar.style.transform=`scaleY(${p})`;
+  bar.style.opacity=p>0?1:0;
+  const u=easeOut(seg(F,...T_URL));
+  url.style.opacity=u;
+  url.style.transform=`translateY(${(1-u)*22}px)`;
+}
+</script>
+</body>
+</html>

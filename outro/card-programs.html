@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>mushenzhen · programs</title>
+<style>
+  @font-face{font-family:"Chakra";src:url("../brand/fonts/ChakraPetch-Regular.ttf");font-weight:400}
+  @font-face{font-family:"Chakra";src:url("../brand/fonts/ChakraPetch-Medium.ttf");font-weight:500}
+  @font-face{font-family:"Chakra";src:url("../brand/fonts/ChakraPetch-SemiBold.ttf");font-weight:600}
+  @font-face{font-family:"Chakra";src:url("../brand/fonts/ChakraPetch-Bold.ttf");font-weight:700}
+  :root{--green:#DFFF2F;--ink:#212121;--white:#fff;--gray:#ACC0BF}
+  *{margin:0;padding:0;box-sizing:border-box}
+  html,body{width:1080px;height:1920px;overflow:hidden;background:var(--ink)}
+  body{font-family:"Chakra",sans-serif;color:var(--white);-webkit-font-smoothing:antialiased}
+  .eyebrow{position:absolute;left:96px;top:176px;font-size:21px;font-weight:500;letter-spacing:.24em;color:var(--green);text-transform:uppercase}
+  .list{position:absolute;left:96px;top:664px;width:888px}
+  .row{position:relative;height:132px;overflow:hidden}
+  .row span{position:absolute;left:0;top:0;font-size:64px;font-weight:600;letter-spacing:.01em;white-space:nowrap}
+  .row span i{font-style:normal;color:var(--green);margin-right:18px;font-weight:400}
+  .rule{position:absolute;left:96px;top:1084px;height:2px;background:rgba(223,255,47,.85);transform-origin:left}
+  .foot{position:absolute;left:96px;top:1128px;font-size:22px;font-weight:500;letter-spacing:.22em;color:var(--gray);text-transform:uppercase}
+  .block{position:absolute;left:0;top:0;width:14px;height:0;background:var(--green)}
+</style>
+</head>
+<body>
+<div class="eyebrow" id="eyebrow">THREE PROGRAMS · ONE FLOOR</div>
+<div class="list" id="list">
+  <div class="row"><span><i>//</i>GARAGE</span></div>
+  <div class="row"><span><i>//</i>HUMAN FLOURISHING</span></div>
+  <div class="row"><span><i>//</i>FRONTIER FUSION</span></div>
+</div>
+<div class="rule" id="rule"></div>
+<div class="foot" id="foot">OCT LOFT C2 · SHENZHEN</div>
+<div class="block" id="block"></div>
+<script>
+const q=new URLSearchParams(location.search);const F=+(q.get('f')||0);
+const clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
+const easeOut=t=>1-Math.pow(1-t,3);
+const easeInOut=t=>t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2;
+const seg=(f,a,b)=>clamp((f-a)/(b-a));
+
+{const p=easeOut(seg(F,0,10));eyebrow.style.opacity=p;eyebrow.style.transform=`translateY(${(1-p)*12}px)`;}
+const rows=[...document.querySelectorAll('.row span')];
+rows.forEach((el,i)=>{
+  const s=6+i*7, p=easeOut(seg(F,s,s+14));
+  el.style.transform=`translateY(${(1-p)*100}%)`;
+  el.style.opacity=p>0?1:0;
+});
+{const p=easeInOut(seg(F,26,40));rule.style.width=(888*p)+'px';rule.style.opacity=p>0?1:0;}
+{const p=easeOut(seg(F,32,44));foot.style.opacity=p;foot.style.transform=`translateY(${(1-p)*14}px)`;}
+{const p=easeInOut(seg(F,40,54));block.style.height=(1920*p)+'px';}
+</script>
+</body>
+</html>

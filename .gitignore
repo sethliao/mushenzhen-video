@@ -1,0 +1,6 @@
+out/
+projects/*/export/
+*.mp4
+*.mov
+.DS_Store
+__pycache__/

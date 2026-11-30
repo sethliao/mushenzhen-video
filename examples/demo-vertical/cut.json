@@ -1,0 +1,25 @@
+{
+  "title": "mushenzhen · a city for makers (vertical demo)",
+  "fps": 24,
+  "canvas": [1080, 1920],
+  "clips": [
+    { "id": "c1", "mediaRef": "0309971F", "in": 6.66, "out": 12.96,
+      "lines": ["Okay, such a mess.", "But it'll be fine", "in just five days."] },
+    { "id": "c2", "mediaRef": "0309971F", "in": 19.30, "out": 23.55,
+      "lines": ["We are building", "everything from zero."] },
+    { "id": "c3", "mediaRef": "D1AE64C1", "in": 49.62, "out": 51.06,
+      "lines": ["The entire space", "was empty."] },
+    { "id": "c4", "mediaRef": "D1AE64C1", "in": 52.80, "out": 55.50,
+      "lines": ["Four rooms,", "half ready."] },
+    { "id": "c5", "mediaRef": "D1AE64C1", "in": 57.72, "out": 59.90,
+      "lines": ["Shenzhen speed.", "Shenzhen speed."] },
+    { "id": "c6", "mediaRef": "F58108EF", "in": 19.50, "out": 22.70,
+      "lines": ["Welcome to", "our factory."] },
+    { "id": "c7", "mediaRef": "F58108EF", "in": 99.20, "out": 105.70,
+      "lines": ["We sell around", "the world.", "Anywhere.", "Mars, Moon, anywhere."] },
+    { "id": "c8", "mediaRef": "0309971F", "in": 53.50, "out": 59.95,
+      "lines": ["All of the events", "in those three programs", "happen in the main hall."] },
+    { "id": "c9", "mediaRef": "F58108EF", "in": 121.10, "out": 123.50,
+      "lines": ["Welcome to my room."] }
+  ]
+}

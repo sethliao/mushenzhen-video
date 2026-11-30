@@ -1,0 +1,78 @@
+{
+  "fps": 24,
+  "totalFrames": 851,
+  "entries": [
+    {
+      "mediaRef": "0309971F",
+      "startFrame": 0,
+      "source": [
+        6.66,
+        12.9683
+      ]
+    },
+    {
+      "mediaRef": "0309971F",
+      "startFrame": 151,
+      "source": [
+        19.3,
+        23.5667
+      ]
+    },
+    {
+      "mediaRef": "D1AE64C1",
+      "startFrame": 253,
+      "source": [
+        49.62,
+        51.095
+      ]
+    },
+    {
+      "mediaRef": "D1AE64C1",
+      "startFrame": 288,
+      "source": [
+        52.8,
+        55.525
+      ]
+    },
+    {
+      "mediaRef": "D1AE64C1",
+      "startFrame": 353,
+      "source": [
+        57.72,
+        59.9033
+      ]
+    },
+    {
+      "mediaRef": "F58108EF",
+      "startFrame": 405,
+      "source": [
+        19.5,
+        22.725
+      ]
+    },
+    {
+      "mediaRef": "F58108EF",
+      "startFrame": 482,
+      "source": [
+        99.2,
+        105.7167
+      ]
+    },
+    {
+      "mediaRef": "0309971F",
+      "startFrame": 638,
+      "source": [
+        53.5,
+        59.975
+      ]
+    },
+    {
+      "mediaRef": "F58108EF",
+      "startFrame": 793,
+      "source": [
+        121.1,
+        123.5333
+      ]
+    }
+  ]
+}

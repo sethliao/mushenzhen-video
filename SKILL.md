@@ -137,6 +137,8 @@ export {format:"video", resolution:"1080p", fps:24,
 - 官方 logo SVG only，3 行网格等比缩放：不重打、不拉伸。
 - 荧光绿不压白底。
 - 媒体/工程/成片不进 vault。
+- **原片不进 Mac 盘**：风盘 `/Volumes/Feng` 直读；转码/代理/抽帧放 `02_work/` 或 `/tmp`，交付后删。
+- 导出只落 `06_export/`，不把 `00_raw` 建在 Studio。
 - 导出、发布、花钱、删源 —— 先问 Seth。
 
 ## 已知坑

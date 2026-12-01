@@ -1,76 +1,82 @@
 {
   "fps": 24,
-  "totalFrames": 1494,
+  "totalFrames": 1547,
   "chatcut": [
     {
       "assetId": "a462ef2342",
       "startFrame": 0,
+      "durationFrames": 53,
+      "sourceIn": 83300000
+    },
+    {
+      "assetId": "a462ef2342",
+      "startFrame": 53,
       "durationFrames": 96,
       "sourceIn": 5120000
     },
     {
       "assetId": "a462ef2342",
-      "startFrame": 96,
+      "startFrame": 149,
       "durationFrames": 160,
       "sourceIn": 9540000
     },
     {
       "assetId": "a462ef2342",
-      "startFrame": 256,
+      "startFrame": 309,
       "durationFrames": 129,
       "sourceIn": 17240000
     },
     {
       "assetId": "a462ef2342",
-      "startFrame": 385,
+      "startFrame": 438,
       "durationFrames": 144,
       "sourceIn": 41610000
     },
     {
       "assetId": "a462ef2342",
-      "startFrame": 529,
+      "startFrame": 582,
       "durationFrames": 122,
       "sourceIn": 48210000
     },
     {
       "assetId": "a462ef2342",
-      "startFrame": 651,
+      "startFrame": 704,
       "durationFrames": 59,
       "sourceIn": 53660000
     },
     {
       "assetId": "a462ef2342",
-      "startFrame": 710,
+      "startFrame": 763,
       "durationFrames": 153,
       "sourceIn": 56220000
     },
     {
       "assetId": "a462ef2342",
-      "startFrame": 863,
+      "startFrame": 916,
       "durationFrames": 138,
       "sourceIn": 92840000
     },
     {
       "assetId": "a462ef2342",
-      "startFrame": 1001,
+      "startFrame": 1054,
       "durationFrames": 130,
       "sourceIn": 102600000
     },
     {
       "assetId": "a462ef2342",
-      "startFrame": 1131,
+      "startFrame": 1184,
       "durationFrames": 71,
       "sourceIn": 111760000
     },
     {
       "assetId": "a462ef2342",
-      "startFrame": 1202,
+      "startFrame": 1255,
       "durationFrames": 157,
       "sourceIn": 167980000
     },
     {
       "assetId": "a462ef2342",
-      "startFrame": 1359,
+      "startFrame": 1412,
       "durationFrames": 135,
       "sourceIn": 176980000
     }
@@ -80,13 +86,21 @@
       "mediaRef": "a462ef2342",
       "startFrame": 0,
       "source": [
+        83.3,
+        85.525
+      ]
+    },
+    {
+      "mediaRef": "a462ef2342",
+      "startFrame": 53,
+      "source": [
         5.12,
         9.1367
       ]
     },
     {
       "mediaRef": "a462ef2342",
-      "startFrame": 96,
+      "startFrame": 149,
       "source": [
         9.54,
         16.2233
@@ -94,7 +108,7 @@
     },
     {
       "mediaRef": "a462ef2342",
-      "startFrame": 256,
+      "startFrame": 309,
       "source": [
         17.24,
         22.6317
@@ -102,7 +116,7 @@
     },
     {
       "mediaRef": "a462ef2342",
-      "startFrame": 385,
+      "startFrame": 438,
       "source": [
         41.61,
         47.6267
@@ -110,7 +124,7 @@
     },
     {
       "mediaRef": "a462ef2342",
-      "startFrame": 529,
+      "startFrame": 582,
       "source": [
         48.21,
         53.31
@@ -118,7 +132,7 @@
     },
     {
       "mediaRef": "a462ef2342",
-      "startFrame": 651,
+      "startFrame": 704,
       "source": [
         53.66,
         56.135
@@ -126,7 +140,7 @@
     },
     {
       "mediaRef": "a462ef2342",
-      "startFrame": 710,
+      "startFrame": 763,
       "source": [
         56.22,
         62.6117
@@ -134,7 +148,7 @@
     },
     {
       "mediaRef": "a462ef2342",
-      "startFrame": 863,
+      "startFrame": 916,
       "source": [
         92.84,
         98.6067
@@ -142,7 +156,7 @@
     },
     {
       "mediaRef": "a462ef2342",
-      "startFrame": 1001,
+      "startFrame": 1054,
       "source": [
         102.6,
         108.0333
@@ -150,7 +164,7 @@
     },
     {
       "mediaRef": "a462ef2342",
-      "startFrame": 1131,
+      "startFrame": 1184,
       "source": [
         111.76,
         114.735
@@ -158,7 +172,7 @@
     },
     {
       "mediaRef": "a462ef2342",
-      "startFrame": 1202,
+      "startFrame": 1255,
       "source": [
         167.98,
         174.5383
@@ -166,7 +180,7 @@
     },
     {
       "mediaRef": "a462ef2342",
-      "startFrame": 1359,
+      "startFrame": 1412,
       "source": [
         176.98,
         182.6217

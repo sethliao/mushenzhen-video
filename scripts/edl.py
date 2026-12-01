@@ -34,12 +34,16 @@ def main(path, outdir=None):
 
     cw, pw, cues_en, cues_bi = [], [], [], []
     cursor = 0
-    for c in spec["clips"]:
+    clips = list(spec["clips"])
+    if spec.get("hook"):
+        h = dict(spec["hook"]); h.setdefault("lines", []); h.setdefault("lines_zh", [])
+        clips = [h] + clips
+    for c in clips:
         tin, tout = float(c["in"]), float(c["out"])
         frames = max(1, round((tout - tin) * fps))
         cw.append({"assetId": c["assetId"], "startFrame": cursor,
                    "durationFrames": frames, "sourceIn": int(round(tin * 1e6))})
-        pw.append({"mediaRef": c["mediaRef"], "startFrame": cursor,
+        pw.append({"mediaRef": c.get("mediaRef", c.get("assetId")), "startFrame": cursor,
                    "source": [round(tin, 4),
                               round(tin + (round((tout - tin) * fps) + EPS_FRAMES) / fps, 4)]})
 

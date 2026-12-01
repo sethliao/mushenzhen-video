@@ -186,5 +186,14 @@
         "卖到全世界。"
       ]
     }
-  ]
+  ],
+  "hook": {
+    "id": "h0",
+    "assetId": "a462ef2342",
+    "in": 83.3,
+    "out": 85.5,
+    "silent": true,
+    "big": "0.005 N",
+    "bigSub": "THE LIGHTEST TOUCH IT CAN FEEL"
+  }
 }

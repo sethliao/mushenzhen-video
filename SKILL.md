@@ -41,6 +41,28 @@ scripts/scaffold.sh <素材目录> <slug>
 - 时码：`inspect_media {wordTimestamps:true, startSeconds, endSeconds}`。
 - 文字：`bl omni --audio out.m4a --text-only`（先抽 64k m4a）。
 
+## 1.5 · 相册素材
+
+现场相册的人群、摊位、产品特写是最好的 b-roll。**匿名就能拿原图。**
+
+```bash
+node scripts/alltuu_album.mjs "<album-url>" "/Volumes/Feng/_Inbox/<project>/album1"
+```
+
+落风盘，不进 Mac；原理与改版修法见 `references/alltuu.md`。
+
+## 1.6 · 开头（二选一）
+
+默认用**摊主卡**，1.5–2.2s，任何片子都做得出来：
+
+```bash
+scripts/render_card.sh outro/card-vendor.html out/card_vendor_1080x1920.mp4 24 53
+```
+
+- 底图用同一条片子里的一帧（市集/摊位/产品）压暗 60%，不另找素材
+- 文案三层：`UNDER THE BANYAN TREE · 榕树下市集` / `PAXINI` + `帕西尼` / `VENDOR STORY · HARDWARE STREET MARKET`
+- 只有素材里真有强钩子才做「画面 + 数字」开头，不要硬凑
+
 ## 3 · 写 `cut.json`（唯一真源）
 
 ```json
@@ -139,6 +161,7 @@ export {format:"video", resolution:"1080p", fps:24,
 - 媒体/工程/成片不进 vault。
 - **原片不进 Mac 盘**：风盘 `/Volumes/Feng` 直读；转码/代理/抽帧放 `02_work/` 或 `/tmp`，交付后删。
 - 导出只落 `06_export/`，不把 `00_raw` 建在 Studio。
+- 相册原图落风盘 `_Inbox`，不落 Mac。
 - 导出、发布、花钱、删源 —— 先问 Seth。
 
 ## 已知坑

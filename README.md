@@ -37,7 +37,10 @@ references/ref-film/      参考片帧（大字、数字、纯色卡、片尾）
 references/visual-language.md  大字怎么选、节奏怎么排
 outro/outro.html          3s logo reveal
 outro/card-programs.html  三条线字卡
+outro/card-vendor.html    摊主卡（1.5–2.2s 默认开头）
+outro/card-market.html    市集片尾卡
 scripts/edl.py            cut.json → ChatCut 参数 + 单语/双语 SRT
+scripts/alltuu_album.mjs  alltuu 相册 → 原图（匿名，落风盘）
 scripts/render_outro.sh   HTML → mp4
 scripts/render_card.sh    通用字卡渲染
 examples/demo-vertical/   已交付示例：40.96s 竖屏品牌片

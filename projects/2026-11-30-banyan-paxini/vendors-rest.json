@@ -1,0 +1,304 @@
+{
+  "outdir": "/Users/seth/000-Studio/10-ContentCreation/2026-11-30-榕树下市集-Paxini/vendors",
+  "vendors": [
+    {
+      "slug": "memory-clip",
+      "name": "MEMORY CLIP",
+      "cn": "记忆夹",
+      "bg_time": 22,
+      "asset": "/Volumes/Feng/_Inbox/muShenzhen/1130/1130_Shiji_Seth/A004_11301235_C092.mov",
+      "desc": "Records your day, turns it into memory for AI agents.",
+      "cuts": [
+        {
+          "in": 20.0,
+          "out": 30.0,
+          "subs": [
+            [
+              20.0,
+              24.6,
+              "So this is our device."
+            ],
+            [
+              24.6,
+              30.0,
+              "It records your daily life — every day."
+            ]
+          ]
+        },
+        {
+          "in": 36.0,
+          "out": 46.0,
+          "subs": [
+            [
+              36.0,
+              40.0,
+              "We built a memory algorithm."
+            ],
+            [
+              40.0,
+              46.0,
+              "It turns your days into memory for AI agents."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ai-module",
+      "name": "AI MODULE",
+      "cn": "AI 模块",
+      "bg_time": 10,
+      "font": "PingFang SC",
+      "asset": "/Volumes/Feng/_Inbox/muShenzhen/1130/1130_Shiji_Seth/A004_11301252_C100.mov",
+      "desc": "把电子机械模块化，普通人也能搞发明。",
+      "cuts": [
+        {
+          "in": 2.0,
+          "out": 14.0,
+          "subs": [
+            [
+              2.0,
+              8.0,
+              "这是我们做的 AI 模块"
+            ],
+            [
+              8.0,
+              14.0,
+              "电子机械全模块化，普通人也能搞发明"
+            ]
+          ]
+        },
+        {
+          "in": 34.0,
+          "out": 48.0,
+          "subs": [
+            [
+              34.0,
+              40.0,
+              "全部 3D 打印，用模块控制"
+            ],
+            [
+              40.0,
+              48.0,
+              "不用懂编程和电子，还能接 MCP 用 AI"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "pcba",
+      "name": "PCB / PCBA",
+      "cn": "电路板代工",
+      "bg_time": 20,
+      "font": "PingFang SC",
+      "asset": "/Volumes/Feng/_Inbox/muShenzhen/1130/1130_Shiji_Seth/A004_11301326_C115.mov",
+      "desc": "从想法到打样，早期就介入。",
+      "cuts": [
+        {
+          "in": 12.0,
+          "out": 24.0,
+          "subs": [
+            [
+              12.0,
+              17.0,
+              "我们做 PCB / PCBA 代工"
+            ],
+            [
+              17.0,
+              24.0,
+              "创业者在设计早期就来找我们"
+            ]
+          ]
+        },
+        {
+          "in": 30.0,
+          "out": 42.0,
+          "subs": [
+            [
+              30.0,
+              36.0,
+              "只有一个想法也可以"
+            ],
+            [
+              36.0,
+              42.0,
+              "从设计一路做到打样"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "drone",
+      "name": "EASY DRONE",
+      "cn": "傻瓜无人机",
+      "bg_time": 18,
+      "font": "PingFang SC",
+      "asset": "/Volumes/Feng/_Inbox/muShenzhen/1130/1130_Shiji_Seth/A004_11301321_C110.mov",
+      "desc": "三分钟学会飞的无人机，低空文旅用。",
+      "cuts": [
+        {
+          "in": 12.0,
+          "out": 26.0,
+          "subs": [
+            [
+              12.0,
+              19.0,
+              "主打普通人三分钟学会飞行"
+            ],
+            [
+              19.0,
+              26.0,
+              "用在低空文旅，飞 3–5 米"
+            ]
+          ]
+        },
+        {
+          "in": 30.0,
+          "out": 40.0,
+          "subs": [
+            [
+              30.0,
+              35.0,
+              "一句话：傻瓜式飞行"
+            ],
+            [
+              35.0,
+              40.0,
+              "已经量产"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "vintage-ai-computer",
+      "name": "VINTAGE AI",
+      "cn": "古董计算机",
+      "bg_time": 10,
+      "font": "PingFang SC",
+      "asset": "/Volumes/Feng/_Inbox/muShenzhen/1130/1130_Shiji_Seth/A004_11301343_C125.mov",
+      "desc": "八十年代的老计算机，接上 AI。",
+      "cuts": [
+        {
+          "in": 3.0,
+          "out": 16.0,
+          "subs": [
+            [
+              3.0,
+              10.0,
+              "八十年代的老计算机"
+            ],
+            [
+              10.0,
+              16.0,
+              "我把它升级成能接 AI"
+            ]
+          ]
+        },
+        {
+          "in": 16.0,
+          "out": 28.0,
+          "subs": [
+            [
+              16.0,
+              22.0,
+              "老键盘，新 AI"
+            ],
+            [
+              22.0,
+              28.0,
+              "古董和现代结合的最佳典范"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "cat-collar",
+      "name": "CAT AGENT",
+      "cn": "猫猫项圈",
+      "bg_time": 30,
+      "font": "PingFang SC",
+      "asset": "/Volumes/Feng/_Inbox/muShenzhen/1130/1130_Shiji_Seth/A004_11301347_C128.mov",
+      "desc": "按猫咪状态驱动家里的玩具。",
+      "cuts": [
+        {
+          "in": 6.0,
+          "out": 20.0,
+          "subs": [
+            [
+              6.0,
+              13.0,
+              "猫咪 Agent 项圈"
+            ],
+            [
+              13.0,
+              20.0,
+              "按它的状态驱动家里的玩具"
+            ]
+          ]
+        },
+        {
+          "in": 26.0,
+          "out": 40.0,
+          "subs": [
+            [
+              26.0,
+              33.0,
+              "睡太久，就让玩具动起来"
+            ],
+            [
+              33.0,
+              40.0,
+              "把它从睡觉里叫去运动"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "etadynamics",
+      "name": "ETADYNAMICS",
+      "cn": "谐波执行器",
+      "bg_time": 12,
+      "asset": "/Volumes/Feng/_Inbox/muShenzhen/1130/1130_Shiji_Seth/A004_11301355_C133.mov",
+      "desc": "Integrated actuator: motor plus reducer.",
+      "cuts": [
+        {
+          "in": 5.0,
+          "out": 20.0,
+          "subs": [
+            [
+              5.0,
+              10.0,
+              "I'm Lu, engineer at Etadynamics."
+            ],
+            [
+              10.0,
+              20.0,
+              "This is our actuator — motor plus reducer."
+            ]
+          ]
+        },
+        {
+          "in": 86.0,
+          "out": 96.0,
+          "subs": [
+            [
+              86.0,
+              90.0,
+              "Our actuator is silent"
+            ],
+            [
+              90.0,
+              96.0,
+              "and impact resistant."
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

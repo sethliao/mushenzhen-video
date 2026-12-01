@@ -1,0 +1,65 @@
+1
+00:00:00,500 --> 00:00:04,200
+So I'm looking for a microphone,
+我来华强北找麦克风、
+
+2
+00:00:04,200 --> 00:00:08,600
+a speaker, some batteries,
+音箱、电池，
+
+3
+00:00:08,600 --> 00:00:12,000
+maybe some PCB providers —
+可能还有 PCB 供应商——
+
+4
+00:00:12,000 --> 00:00:14,300
+let's see what we can find here.
+看看这里能挖到什么。
+
+5
+00:00:14,400 --> 00:00:17,400
+I'm Maximilian, from Helsinki.
+我是 Maximilian，赫尔辛基来的。
+
+6
+00:00:17,400 --> 00:00:20,400
+First time in Shenzhen — lots of fun.
+第一次来深圳，很好玩。
+
+7
+00:00:20,400 --> 00:00:23,700
+Say something in Chinese —
+说两句中文——
+
+8
+00:00:23,700 --> 00:00:25,900
+Nǐ hǎo.
+你好。
+
+9
+00:00:25,900 --> 00:00:28,700
+Nǐ hǎo piào liang.
+你好漂亮。
+
+10
+00:00:28,700 --> 00:00:32,700
+I'm super excited to start building.
+我特别想马上动手做。
+
+11
+00:00:32,700 --> 00:00:38,700
+That's the opportunity of being in Shenzhen — the speed.
+这就是深圳的机会：速度。
+
+12
+00:00:38,700 --> 00:00:42,700
+I have this list,
+我列了张清单，
+
+13
+00:00:42,700 --> 00:00:46,700
+and now I can go talk to people and buy it.
+现在可以直接找人谈、直接买。
+

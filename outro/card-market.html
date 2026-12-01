@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Under the Banyan Tree · endcard</title>
+<style>
+  @font-face{font-family:"Chakra";src:url("../brand/fonts/ChakraPetch-Regular.ttf");font-weight:400}
+  @font-face{font-family:"Chakra";src:url("../brand/fonts/ChakraPetch-Medium.ttf");font-weight:500}
+  @font-face{font-family:"Chakra";src:url("../brand/fonts/ChakraPetch-SemiBold.ttf");font-weight:600}
+  @font-face{font-family:"Chakra";src:url("../brand/fonts/ChakraPetch-Bold.ttf");font-weight:700}
+  :root{--green:#DFFF2F;--ink:#212121;--white:#fff;--gray:#ACC0BF}
+  *{margin:0;padding:0;box-sizing:border-box}
+  html,body{width:1080px;height:1920px;overflow:hidden;background:var(--ink)}
+  body{font-family:"Chakra","PingFang SC",sans-serif;color:var(--white);-webkit-font-smoothing:antialiased}
+  .eyebrow{position:absolute;left:96px;top:200px;font-size:22px;font-weight:500;letter-spacing:.2em;color:var(--green)}
+  .title{position:absolute;left:96px;top:640px;width:900px}
+  .title b{display:block;font-size:104px;font-weight:700;line-height:.92;letter-spacing:-.02em;color:var(--white)}
+  .title b.g{color:var(--green);margin-top:6px}
+  .sub{position:absolute;left:96px;top:960px;width:820px;font-size:21px;font-weight:500;letter-spacing:.16em;color:var(--gray);line-height:1.7;text-transform:uppercase}
+  .tag{position:absolute;left:96px;top:1560px;font-size:20px;font-weight:500;letter-spacing:.26em;color:var(--green)}
+  .who{position:absolute;left:96px;top:1604px;font-size:40px;font-weight:600;letter-spacing:.02em;color:var(--white)}
+  .bar{position:absolute;left:0;right:0;bottom:0;height:150px;background:var(--green);transform-origin:bottom}
+  .url{position:absolute;left:96px;bottom:44px;font-size:58px;font-weight:700;color:var(--ink)}
+  .ruler{position:absolute;left:96px;top:1100px;width:15px;height:150px;overflow:hidden;background:linear-gradient(to right,rgba(223,255,47,.28) 0 1px,transparent 1px 100%)}
+  .ruler b{position:absolute;left:0;width:14px;height:1px;background:rgba(223,255,47,.55)}
+</style>
+</head>
+<body>
+<div class="eyebrow" id="eb">UNDER THE BANYAN TREE · 榕树下市集</div>
+<div class="title"><b id="l1">HARDWARE</b><b class="g" id="l2">STREET MARKET</b></div>
+<div class="sub" id="sub">NEW PRODUCTS · MAKER PROJECTS<br>CREATIVE PROTOTYPES</div>
+<div class="ruler" id="ruler"></div>
+<div class="tag" id="tag">FEATURED MAKER</div>
+<div class="who" id="who">PAXINI · 帕西尼</div>
+<div class="bar" id="bar"></div>
+<div class="url" id="url">paxini.com/cn</div>
+<script>
+const q=new URLSearchParams(location.search);const F=+(q.get('f')||0);
+const clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
+const easeOut=t=>1-Math.pow(1-t,3);
+const easeInOut=t=>t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2;
+const seg=(f,a,b)=>clamp((f-a)/(b-a));
+{const p=easeOut(seg(F,0,10));eb.style.opacity=p;eb.style.transform=`translateY(${(1-p)*12}px)`;}
+{const p=easeOut(seg(F,6,20));l1.style.opacity=p;l1.style.transform=`translateY(${(1-p)*40}px)`;}
+{const p=easeOut(seg(F,12,26));l2.style.opacity=p;l2.style.transform=`translateY(${(1-p)*40}px)`;}
+{const p=easeOut(seg(F,22,34));sub.style.opacity=p;sub.style.transform=`translateY(${(1-p)*16}px)`;}
+{const p=easeInOut(seg(F,28,42));ruler.style.height=(150*p)+'px';ruler.style.opacity=p>0?1:0;
+ if(!ruler.childElementCount){for(let i=0;i<6;i++){const b=document.createElement('b');b.style.top=(i*26)+'px';ruler.appendChild(b);}}}
+{const p=easeOut(seg(F,34,46));tag.style.opacity=p;who.style.opacity=p;who.style.transform=`translateY(${(1-p)*14}px)`;}
+{const p=easeInOut(seg(F,44,56));bar.style.transform=`scaleY(${p})`;bar.style.opacity=p>0?1:0;
+ const u=easeOut(seg(F,50,60));url.style.opacity=u;url.style.transform=`translateY(${(1-u)*20}px)`;}
+</script>
+</body>
+</html>

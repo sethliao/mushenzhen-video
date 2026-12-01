@@ -1,0 +1,120 @@
+1
+00:00:00,000 --> 00:00:02,455
+Hi everyone from the world.
+大家好。
+
+2
+00:00:02,538 --> 00:00:04,000
+We are PaXini AI.
+我们是帕西尼。
+
+3
+00:00:04,000 --> 00:00:05,667
+We do tactile sensors.
+我们做触觉传感器。
+
+4
+00:00:05,750 --> 00:00:08,015
+The full-stack tactile solution
+面向具身智能的
+
+5
+00:00:08,098 --> 00:00:10,667
+provider for embodied intelligence.
+触觉感知全栈方案商。
+
+6
+00:00:10,667 --> 00:00:13,275
+A lot of humanoid robot companies
+全球很多机器人公司
+
+7
+00:00:13,358 --> 00:00:16,042
+all over the world are our clients.
+都是我们的客户。
+
+8
+00:00:16,042 --> 00:00:18,875
+We develop our own dexterous hands
+我们也做自己的灵巧手，
+
+9
+00:00:18,958 --> 00:00:22,042
+fully covered with our tactile matrix.
+整只手铺满触觉矩阵。
+
+10
+00:00:22,042 --> 00:00:25,256
+And based on that, our own humanoid robot —
+在此基础上我们有自己的机器人——
+
+11
+00:00:25,339 --> 00:00:27,125
+double-arm, wheeled type.
+双臂轮式。
+
+12
+00:00:27,125 --> 00:00:29,583
+Why wheeled, not bipedal?
+为什么是轮式，不是双足？
+
+13
+00:00:29,583 --> 00:00:31,630
+Because we want our robots
+因为我们希望机器人
+
+14
+00:00:31,713 --> 00:00:34,620
+to work stably in industrial scenarios
+在工业场景里稳定工作，
+
+15
+00:00:34,704 --> 00:00:35,958
+and in real life.
+在真实生活里也一样。
+
+16
+00:00:35,958 --> 00:00:38,786
+When you put your hands on it,
+把手放上去，
+
+17
+00:00:38,870 --> 00:00:41,708
+you can see the force changing.
+就能看到力的变化。
+
+18
+00:00:41,708 --> 00:00:44,417
+Each sensor collects 16 types
+每个传感器能采集
+
+19
+00:00:44,500 --> 00:00:47,125
+of force-related information.
+16 种力相关信息。
+
+20
+00:00:47,125 --> 00:00:50,083
+This is our data collection glove.
+这是我们的数据采集手套。
+
+21
+00:00:50,083 --> 00:00:53,526
+Four data collection factories in China,
+国内四个数据采集工厂，
+
+22
+00:00:53,610 --> 00:00:56,625
+selling standardized data worldwide.
+标准化数据卖到全球。
+
+23
+00:00:56,625 --> 00:00:59,294
+We produce standardized data
+我们生产标准化数据，
+
+24
+00:00:59,378 --> 00:01:02,250
+and sell it all over the world.
+卖到全世界。
+

@@ -1,0 +1,190 @@
+{
+  "title": "mushenzhen · under the banyan tree · paxini feature",
+  "fps": 24,
+  "canvas": [
+    1080,
+    1920
+  ],
+  "clips": [
+    {
+      "id": "c1",
+      "mediaRef": "a462ef2342",
+      "assetId": "a462ef2342",
+      "in": 5.12,
+      "out": 9.1,
+      "lines": [
+        "Hi everyone from the world.",
+        "We are PaXini AI."
+      ],
+      "lines_zh": [
+        "大家好。",
+        "我们是帕西尼。"
+      ]
+    },
+    {
+      "id": "c2",
+      "mediaRef": "a462ef2342",
+      "assetId": "a462ef2342",
+      "in": 9.54,
+      "out": 16.2,
+      "lines": [
+        "We do tactile sensors.",
+        "The full-stack tactile solution",
+        "provider for embodied intelligence."
+      ],
+      "lines_zh": [
+        "我们做触觉传感器。",
+        "面向具身智能的",
+        "触觉感知全栈方案商。"
+      ]
+    },
+    {
+      "id": "c3",
+      "mediaRef": "a462ef2342",
+      "assetId": "a462ef2342",
+      "in": 17.24,
+      "out": 22.6,
+      "lines": [
+        "A lot of humanoid robot companies",
+        "all over the world are our clients."
+      ],
+      "lines_zh": [
+        "全球很多机器人公司",
+        "都是我们的客户。"
+      ]
+    },
+    {
+      "id": "c4",
+      "mediaRef": "a462ef2342",
+      "assetId": "a462ef2342",
+      "in": 41.61,
+      "out": 47.6,
+      "lines": [
+        "We develop our own dexterous hands",
+        "fully covered with our tactile matrix."
+      ],
+      "lines_zh": [
+        "我们也做自己的灵巧手，",
+        "整只手铺满触觉矩阵。"
+      ]
+    },
+    {
+      "id": "c5",
+      "mediaRef": "a462ef2342",
+      "assetId": "a462ef2342",
+      "in": 48.21,
+      "out": 53.3,
+      "lines": [
+        "And based on that, our own humanoid robot —",
+        "double-arm, wheeled type."
+      ],
+      "lines_zh": [
+        "在此基础上我们有自己的机器人——",
+        "双臂轮式。"
+      ]
+    },
+    {
+      "id": "c6",
+      "mediaRef": "a462ef2342",
+      "assetId": "a462ef2342",
+      "in": 53.66,
+      "out": 56.1,
+      "lines": [
+        "Why wheeled, not bipedal?"
+      ],
+      "lines_zh": [
+        "为什么是轮式，不是双足？"
+      ]
+    },
+    {
+      "id": "c7",
+      "mediaRef": "a462ef2342",
+      "assetId": "a462ef2342",
+      "in": 56.22,
+      "out": 62.6,
+      "lines": [
+        "Because we want our robots",
+        "to work stably in industrial scenarios",
+        "and in real life."
+      ],
+      "lines_zh": [
+        "因为我们希望机器人",
+        "在工业场景里稳定工作，",
+        "在真实生活里也一样。"
+      ]
+    },
+    {
+      "id": "c8",
+      "mediaRef": "a462ef2342",
+      "assetId": "a462ef2342",
+      "in": 92.84,
+      "out": 98.6,
+      "lines": [
+        "When you put your hands on it,",
+        "you can see the force changing."
+      ],
+      "lines_zh": [
+        "把手放上去，",
+        "就能看到力的变化。"
+      ]
+    },
+    {
+      "id": "c9",
+      "mediaRef": "a462ef2342",
+      "assetId": "a462ef2342",
+      "in": 102.6,
+      "out": 108.0,
+      "lines": [
+        "Each sensor collects 16 types",
+        "of force-related information."
+      ],
+      "lines_zh": [
+        "每个传感器能采集",
+        "16 种力相关信息。"
+      ]
+    },
+    {
+      "id": "c10",
+      "mediaRef": "a462ef2342",
+      "assetId": "a462ef2342",
+      "in": 111.76,
+      "out": 114.72,
+      "lines": [
+        "This is our data collection glove."
+      ],
+      "lines_zh": [
+        "这是我们的数据采集手套。"
+      ]
+    },
+    {
+      "id": "c11",
+      "mediaRef": "a462ef2342",
+      "assetId": "a462ef2342",
+      "in": 167.98,
+      "out": 174.54,
+      "lines": [
+        "Four data collection factories in China,",
+        "selling standardized data worldwide."
+      ],
+      "lines_zh": [
+        "国内四个数据采集工厂，",
+        "标准化数据卖到全球。"
+      ]
+    },
+    {
+      "id": "c12",
+      "mediaRef": "a462ef2342",
+      "assetId": "a462ef2342",
+      "in": 176.98,
+      "out": 182.6,
+      "lines": [
+        "We produce standardized data",
+        "and sell it all over the world."
+      ],
+      "lines_zh": [
+        "我们生产标准化数据，",
+        "卖到全世界。"
+      ]
+    }
+  ]
+}

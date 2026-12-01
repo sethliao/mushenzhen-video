@@ -1,0 +1,176 @@
+{
+  "fps": 24,
+  "totalFrames": 1494,
+  "chatcut": [
+    {
+      "assetId": "a462ef2342",
+      "startFrame": 0,
+      "durationFrames": 96,
+      "sourceIn": 5120000
+    },
+    {
+      "assetId": "a462ef2342",
+      "startFrame": 96,
+      "durationFrames": 160,
+      "sourceIn": 9540000
+    },
+    {
+      "assetId": "a462ef2342",
+      "startFrame": 256,
+      "durationFrames": 129,
+      "sourceIn": 17240000
+    },
+    {
+      "assetId": "a462ef2342",
+      "startFrame": 385,
+      "durationFrames": 144,
+      "sourceIn": 41610000
+    },
+    {
+      "assetId": "a462ef2342",
+      "startFrame": 529,
+      "durationFrames": 122,
+      "sourceIn": 48210000
+    },
+    {
+      "assetId": "a462ef2342",
+      "startFrame": 651,
+      "durationFrames": 59,
+      "sourceIn": 53660000
+    },
+    {
+      "assetId": "a462ef2342",
+      "startFrame": 710,
+      "durationFrames": 153,
+      "sourceIn": 56220000
+    },
+    {
+      "assetId": "a462ef2342",
+      "startFrame": 863,
+      "durationFrames": 138,
+      "sourceIn": 92840000
+    },
+    {
+      "assetId": "a462ef2342",
+      "startFrame": 1001,
+      "durationFrames": 130,
+      "sourceIn": 102600000
+    },
+    {
+      "assetId": "a462ef2342",
+      "startFrame": 1131,
+      "durationFrames": 71,
+      "sourceIn": 111760000
+    },
+    {
+      "assetId": "a462ef2342",
+      "startFrame": 1202,
+      "durationFrames": 157,
+      "sourceIn": 167980000
+    },
+    {
+      "assetId": "a462ef2342",
+      "startFrame": 1359,
+      "durationFrames": 135,
+      "sourceIn": 176980000
+    }
+  ],
+  "palmier": [
+    {
+      "mediaRef": "a462ef2342",
+      "startFrame": 0,
+      "source": [
+        5.12,
+        9.1367
+      ]
+    },
+    {
+      "mediaRef": "a462ef2342",
+      "startFrame": 96,
+      "source": [
+        9.54,
+        16.2233
+      ]
+    },
+    {
+      "mediaRef": "a462ef2342",
+      "startFrame": 256,
+      "source": [
+        17.24,
+        22.6317
+      ]
+    },
+    {
+      "mediaRef": "a462ef2342",
+      "startFrame": 385,
+      "source": [
+        41.61,
+        47.6267
+      ]
+    },
+    {
+      "mediaRef": "a462ef2342",
+      "startFrame": 529,
+      "source": [
+        48.21,
+        53.31
+      ]
+    },
+    {
+      "mediaRef": "a462ef2342",
+      "startFrame": 651,
+      "source": [
+        53.66,
+        56.135
+      ]
+    },
+    {
+      "mediaRef": "a462ef2342",
+      "startFrame": 710,
+      "source": [
+        56.22,
+        62.6117
+      ]
+    },
+    {
+      "mediaRef": "a462ef2342",
+      "startFrame": 863,
+      "source": [
+        92.84,
+        98.6067
+      ]
+    },
+    {
+      "mediaRef": "a462ef2342",
+      "startFrame": 1001,
+      "source": [
+        102.6,
+        108.0333
+      ]
+    },
+    {
+      "mediaRef": "a462ef2342",
+      "startFrame": 1131,
+      "source": [
+        111.76,
+        114.735
+      ]
+    },
+    {
+      "mediaRef": "a462ef2342",
+      "startFrame": 1202,
+      "source": [
+        167.98,
+        174.5383
+      ]
+    },
+    {
+      "mediaRef": "a462ef2342",
+      "startFrame": 1359,
+      "source": [
+        176.98,
+        182.6217
+      ]
+    }
+  ]
+}

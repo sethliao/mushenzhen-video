@@ -45,27 +45,56 @@ def _font(size, cjk=False):
     return ImageFont.truetype(os.path.join(ROOT, "brand/fonts/ChakraPetch-Bold.ttf"), size)
 
 
-def sub_png(text, out, cjk=False, size=54):
+def sub_png(text, out, cjk=False, size=52, second=None, second_cjk=None):
+    """One subtitle block: line 1 (original) + optional line 2 (translation)."""
     from PIL import Image, ImageDraw
     img = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(img)
     f = _font(size, cjk)
-    # wrap to ~900px
-    words, lines, cur = text.split(" "), [], ""
-    for w in words:
-        t = (cur + " " + w).strip()
-        if d.textlength(t, font=f) > 900 and cur:
-            lines.append(cur); cur = w
-        else:
-            cur = t
-    lines.append(cur)
-    lh = int(size * 1.35)
-    y = 1490 - (len(lines) - 1) * lh // 2
-    for ln in lines:
+    f2 = _font(int(size * 0.9), bool(second_cjk))
+
+    def wrap(t, font, maxw=900):
+        if not t:
+            return []
+        words, lines, cur = t.split(" "), [], ""
+        for w in words:
+            nxt = (cur + " " + w).strip()
+            if d.textlength(nxt, font=font) > maxw and cur:
+                lines.append(cur); cur = w
+            else:
+                cur = nxt
+        lines.append(cur)
+        return lines
+
+    l1 = wrap(text, f)
+    l2 = wrap(second, f2) if second else []
+    lh1, lh2 = int(size * 1.3), int(size * 1.25)
+    total = len(l1) * lh1 + len(l2) * lh2 + (10 if l2 else 0)
+    y = 1500 - total // 2
+    gap = 10 if l2 else 0
+    for ln in l1:
         tw = d.textlength(ln, font=f)
         d.text(((W - tw) / 2, y), ln, font=f, fill=(255, 255, 255, 255),
                stroke_width=7, stroke_fill=(0, 0, 0, 235))
-        y += lh
+        y += lh1
+    y += gap
+    for ln in l2:
+        tw = d.textlength(ln, font=f2)
+        d.text(((W - tw) / 2, y), ln, font=f2, fill=(233, 233, 224, 255),
+               stroke_width=6, stroke_fill=(0, 0, 0, 235))
+        y += lh2
+    img.save(out)
+
+
+def big_png(word, out, cjk=False, size=104):
+    from PIL import Image, ImageDraw
+    img = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img)
+    f = _font(size, cjk)
+    while d.textlength(word, font=f) > 900 and size > 48:
+        size -= 6; f = _font(size, cjk)
+    d.text((76, 300), word, font=f, fill=(223, 255, 47, 255),
+           stroke_width=8, stroke_fill=(0, 0, 0, 245))
     img.save(out)
 
 
@@ -78,15 +107,17 @@ def subs_movie(vendor, work, total):
     cues = []
     off = CARD
     for c in vendor["cuts"]:
-        for s, e, txt in c.get("subs", []):
-            cues.append((off + s - c["in"], off + e - c["in"], txt))
+        for cue in c.get("subs", []):
+            sb, eb, txt = cue[0], cue[1], cue[2]
+            tr = cue[3] if len(cue) > 3 else None
+            cues.append((off + sb - c["in"], off + eb - c["in"], txt, tr))
         off += c["out"] - c["in"]
     cues.sort()
-    for i, (a, b, txt) in enumerate(cues):
+    for i, (a, b, txt, tr) in enumerate(cues):
         if a > t + 0.02:
             segs.append((blank, a - t, f"gap{i}"))
         png = os.path.join(work, f"sub{i}.png")
-        sub_png(txt, png, cjk)
+        sub_png(txt, png, cjk, second=tr, second_cjk=not cjk)
         segs.append((png, max(0.5, b - a), f"cue{i}"))
         t = max(t, b)
     if total > t + 0.02:
@@ -100,6 +131,39 @@ def subs_movie(vendor, work, total):
     lst = os.path.join(work, "subs_list.txt")
     open(lst, "w").write("".join(f"file '{f}'\n" for f in files))
     out = os.path.join(work, "subs.mov")
+    run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", lst, "-c", "copy", out])
+    return out
+
+
+def big_movie(vendor, work, total):
+    from PIL import Image
+    blank = os.path.join(work, "blank2.png")
+    Image.new("RGBA", (W, H), (0, 0, 0, 0)).save(blank)
+    cjk = vendor.get("font") == "PingFang SC"
+    segs, t, i = [], 0.0, 0
+    off = CARD
+    for c in vendor["cuts"]:
+        dur = c["out"] - c["in"]
+        w = c.get("big")
+        if w:
+            if off > t + 0.02:
+                segs.append((blank, off - t))
+            png = os.path.join(work, f"big{i}.png")
+            big_png(w, png, cjk)
+            segs.append((png, dur)); i += 1
+        t = off + dur
+        off += dur
+    if total > t + 0.02:
+        segs.append((blank, total - t))
+    files = []
+    for j, (png, dur) in enumerate(segs):
+        o = os.path.join(work, f"bq{j}.mov")
+        run(["ffmpeg", "-v", "error", "-y", "-loop", "1", "-i", png, "-t", f"{dur:.3f}",
+             "-r", str(FPS), "-c:v", "qtrle", "-pix_fmt", "argb", o])
+        files.append(o)
+    lst = os.path.join(work, "big_list.txt")
+    open(lst, "w").write("".join(f"file '{f}'\n" for f in files))
+    out = os.path.join(work, "big.mov")
     run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", lst, "-c", "copy", out])
     return out
 
@@ -158,13 +222,14 @@ def build(vendor, outdir):
 
         total = CARD + sum(c["out"] - c["in"] for c in vendor["cuts"]) + END
         subs = subs_movie(vendor, work, total)
+        big = big_movie(vendor, work, total)
         os.makedirs(outdir, exist_ok=True)
         suffix = "_nocover" if NOCARD else ""
         out = os.path.join(outdir, f"vendor_{vendor['slug']}{suffix}_1080x1920.mp4")
-        run(["ffmpeg", "-v", "error", "-y", "-i", base, "-i", subs, "-stream_loop", "-1", "-i", BGM,
+        run(["ffmpeg", "-v", "error", "-y", "-i", base, "-i", subs, "-i", big, "-stream_loop", "-1", "-i", BGM,
              "-filter_complex",
-             f"[0:v][1:v]overlay=0:0:format=auto[vbase];[vbase]format=yuv420p[v];"
-             f"[2:a]volume=-22dB,atrim=0:{total:.2f},afade=t=in:st=0:d=1.0,"
+             f"[0:v][1:v]overlay=0:0:format=auto[v1];[v1][2:v]overlay=0:0:format=auto[vbase];[vbase]format=yuv420p[v];"
+             f"[3:a]volume=-22dB,atrim=0:{total:.2f},afade=t=in:st=0:d=1.0,"
              f"afade=t=out:st={max(0,total-1.2):.2f}:d=1.2[bg];[0:a][bg]amix=inputs=2:duration=first:dropout_transition=0[a]",
              "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-crf", "17", "-preset", "medium",
              "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", out])

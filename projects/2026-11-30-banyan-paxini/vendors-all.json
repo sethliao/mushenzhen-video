@@ -1,0 +1,566 @@
+{
+  "outdir": "/Users/seth/000-Studio/10-ContentCreation/2026-11-30-榕树下市集-Paxini/vendors",
+  "vendors": [
+    {
+      "slug": "mutebox",
+      "name": "MUTEBOX",
+      "cn": "静音话筒",
+      "bg_time": 46,
+      "asset": "/Volumes/Feng/_Inbox/muShenzhen/1130/1130_Shiji_Seth/A004_11301247_C096.mov",
+      "cuts": [
+        {
+          "in": 8.06,
+          "out": 16.49,
+          "big": "VOICE BOOTH",
+          "subs": [
+            [
+              8.06,
+              12.2,
+              "Mutebox is your personal voice booth.",
+              "Mutebox 是你的私人静音舱。"
+            ],
+            [
+              12.2,
+              16.49,
+              "And it has two forms.",
+              "它有两种形态。"
+            ]
+          ]
+        },
+        {
+          "in": 33.0,
+          "out": 37.8,
+          "big": "VOICE INPUT",
+          "subs": [
+            [
+              33.0,
+              35.2,
+              "This is a voice input device.",
+              "这是一个语音输入设备。"
+            ],
+            [
+              35.2,
+              37.8,
+              "If you speak to it —",
+              "你对着它说话——"
+            ]
+          ]
+        },
+        {
+          "in": 43.0,
+          "out": 50.0,
+          "big": "PRIVATE",
+          "subs": [
+            [
+              43.0,
+              46.4,
+              "People around you cannot hear you.",
+              "旁边的人听不到你。"
+            ],
+            [
+              46.4,
+              50.0,
+              "It protects your privacy.",
+              "保护你的隐私。"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "longevity",
+      "name": "LONGEVITY",
+      "cn": "蓝精宝",
+      "bg_time": 30,
+      "asset": "/Volumes/Feng/_Inbox/muShenzhen/1130/1130_Shiji_Seth/A004_11301255_C103.mov",
+      "cuts": [
+        {
+          "in": 8.68,
+          "out": 18.56,
+          "big": "藍精寶",
+          "subs": [
+            [
+              8.68,
+              12.6,
+              "我們這個產品是「藍精寶」",
+              "This product is Blue Essence."
+            ],
+            [
+              12.6,
+              18.56,
+              "主要做冷沖、熱沖、拉伸",
+              "Cold, heat and stretch recovery."
+            ]
+          ]
+        },
+        {
+          "in": 25.28,
+          "out": 34.64,
+          "big": "運動恢復",
+          "subs": [
+            [
+              25.28,
+              29.5,
+              "比如我們的冷沖",
+              "Take our cold therapy —"
+            ],
+            [
+              29.5,
+              34.64,
+              "對運動員做肌肉深層消炎",
+              "deep recovery for athletes."
+            ]
+          ]
+        }
+      ],
+      "font": "PingFang SC"
+    },
+    {
+      "slug": "shenopoly",
+      "name": "SHENOPOLY",
+      "cn": "深圳大富翁",
+      "bg_time": 60,
+      "asset": "/Volumes/Feng/_Inbox/muShenzhen/1130/1130_Shiji_Seth/A004_11301338_C124.mov",
+      "cuts": [
+        {
+          "in": 5.54,
+          "out": 13.0,
+          "big": "SHENOPOLY",
+          "subs": [
+            [
+              5.54,
+              8.4,
+              "This is a board game.",
+              "这是一款桌游。"
+            ],
+            [
+              8.4,
+              13.0,
+              "A satirical riff on Monopoly — Shenopoly.",
+              "恶搞大富翁的《深圳大富翁》。"
+            ]
+          ]
+        },
+        {
+          "in": 29.01,
+          "out": 40.77,
+          "big": "PAY RENT",
+          "subs": [
+            [
+              29.01,
+              34.4,
+              "Instead of buying property,",
+              "不是买地，"
+            ],
+            [
+              34.4,
+              40.77,
+              "you pay rent, then commute to work.",
+              "而是交房租、通勤上班。"
+            ]
+          ]
+        },
+        {
+          "in": 79.33,
+          "out": 89.0,
+          "big": "BRAILLE",
+          "subs": [
+            [
+              79.33,
+              84.0,
+              "I wanted this game accessible.",
+              "我希望这游戏人人能玩。"
+            ],
+            [
+              84.0,
+              89.0,
+              "Braille overlay on every card.",
+              "每张卡都有盲文。"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "kinetic-harmony",
+      "name": "KINETIC HARMONY",
+      "cn": "单手伴奏",
+      "bg_time": 30,
+      "asset": "/Volumes/Feng/_Inbox/muShenzhen/1130/1130_Shiji_Seth/A004_11301413_C139.mov",
+      "cuts": [
+        {
+          "in": 1.74,
+          "out": 11.83,
+          "big": "ONE HAND",
+          "subs": [
+            [
+              1.74,
+              5.0,
+              "This is an app: Kinetic Harmony.",
+              "这个应用叫 Kinetic Harmony。"
+            ],
+            [
+              5.0,
+              11.83,
+              "It lets anybody accompany themselves.",
+              "让任何人自己伴奏。"
+            ]
+          ]
+        },
+        {
+          "in": 15.56,
+          "out": 23.28,
+          "big": "7 KEYS",
+          "subs": [
+            [
+              15.56,
+              19.9,
+              "I built it so people can sing with themselves.",
+              "做它是为了让人自己唱。"
+            ],
+            [
+              19.9,
+              23.28,
+              "One hand is enough.",
+              "一只手就够。"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "memory-clip",
+      "name": "MEMORY CLIP",
+      "cn": "记忆夹",
+      "bg_time": 22,
+      "asset": "/Volumes/Feng/_Inbox/muShenzhen/1130/1130_Shiji_Seth/A004_11301235_C092.mov",
+      "cuts": [
+        {
+          "in": 20.0,
+          "out": 30.0,
+          "big": "MEMORY",
+          "subs": [
+            [
+              20.0,
+              24.6,
+              "So this is our device.",
+              "这是我们的设备。"
+            ],
+            [
+              24.6,
+              30.0,
+              "It records your daily life — every day.",
+              "它每天记录你的生活。"
+            ]
+          ]
+        },
+        {
+          "in": 36.0,
+          "out": 46.0,
+          "big": "FOR AI AGENTS",
+          "subs": [
+            [
+              36.0,
+              40.0,
+              "We built a memory algorithm.",
+              "我们做了一套记忆算法。"
+            ],
+            [
+              40.0,
+              46.0,
+              "It turns your days into memory for AI agents.",
+              "把日子变成 AI 能用的记忆。"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ai-module",
+      "name": "AI MODULE",
+      "cn": "AI 模块",
+      "bg_time": 10,
+      "asset": "/Volumes/Feng/_Inbox/muShenzhen/1130/1130_Shiji_Seth/A004_11301252_C100.mov",
+      "cuts": [
+        {
+          "in": 2.0,
+          "out": 14.0,
+          "big": "AI 模塊",
+          "subs": [
+            [
+              2.0,
+              8.0,
+              "这是我们做的 AI 模块",
+              "Our AI module —"
+            ],
+            [
+              8.0,
+              14.0,
+              "电子机械全模块化，普通人也能搞发明",
+              "electronics and mechanics, all modular."
+            ]
+          ]
+        },
+        {
+          "in": 34.0,
+          "out": 48.0,
+          "big": "3D 打印",
+          "subs": [
+            [
+              34.0,
+              40.0,
+              "全部 3D 打印，用模块控制",
+              "All 3D printed, driven by the module."
+            ],
+            [
+              40.0,
+              48.0,
+              "不用懂编程和电子，还能接 MCP 用 AI",
+              "No coding — and it speaks MCP."
+            ]
+          ]
+        }
+      ],
+      "font": "PingFang SC"
+    },
+    {
+      "slug": "pcba",
+      "name": "PCB / PCBA",
+      "cn": "电路板代工",
+      "bg_time": 20,
+      "asset": "/Volumes/Feng/_Inbox/muShenzhen/1130/1130_Shiji_Seth/A004_11301326_C115.mov",
+      "cuts": [
+        {
+          "in": 12.0,
+          "out": 24.0,
+          "big": "PCB / PCBA",
+          "subs": [
+            [
+              12.0,
+              17.0,
+              "我们做 PCB / PCBA 代工",
+              "We build PCBs and PCBAs."
+            ],
+            [
+              17.0,
+              24.0,
+              "创业者在设计早期就来找我们",
+              "Founders come to us early."
+            ]
+          ]
+        },
+        {
+          "in": 30.0,
+          "out": 42.0,
+          "big": "打樣",
+          "subs": [
+            [
+              30.0,
+              36.0,
+              "只有一个想法也可以",
+              "A rough idea is enough."
+            ],
+            [
+              36.0,
+              42.0,
+              "从设计一路做到打样",
+              "From design to prototype."
+            ]
+          ]
+        }
+      ],
+      "font": "PingFang SC"
+    },
+    {
+      "slug": "drone",
+      "name": "EASY DRONE",
+      "cn": "傻瓜无人机",
+      "bg_time": 18,
+      "asset": "/Volumes/Feng/_Inbox/muShenzhen/1130/1130_Shiji_Seth/A004_11301321_C110.mov",
+      "cuts": [
+        {
+          "in": 12.0,
+          "out": 26.0,
+          "big": "3 分鐘",
+          "subs": [
+            [
+              12.0,
+              19.0,
+              "主打普通人三分钟学会飞行",
+              "Anyone can fly it in 3 minutes."
+            ],
+            [
+              19.0,
+              26.0,
+              "用在低空文旅，飞 3–5 米",
+              "For low-altitude tourism."
+            ]
+          ]
+        },
+        {
+          "in": 30.0,
+          "out": 40.0,
+          "big": "傻瓜式",
+          "subs": [
+            [
+              30.0,
+              35.0,
+              "一句话：傻瓜式飞行",
+              "In one word: foolproof."
+            ],
+            [
+              35.0,
+              40.0,
+              "已经量产",
+              "Already in production."
+            ]
+          ]
+        }
+      ],
+      "font": "PingFang SC"
+    },
+    {
+      "slug": "vintage-ai-computer",
+      "name": "VINTAGE AI",
+      "cn": "古董计算机",
+      "bg_time": 10,
+      "asset": "/Volumes/Feng/_Inbox/muShenzhen/1130/1130_Shiji_Seth/A004_11301343_C125.mov",
+      "cuts": [
+        {
+          "in": 3.0,
+          "out": 16.0,
+          "big": "1980s",
+          "subs": [
+            [
+              3.0,
+              10.0,
+              "八十年代的老计算机",
+              "A computer from the 1980s."
+            ],
+            [
+              10.0,
+              16.0,
+              "我把它升级成能接 AI",
+              "I upgraded it to run AI."
+            ]
+          ]
+        },
+        {
+          "in": 16.0,
+          "out": 28.0,
+          "big": "＋ AI",
+          "subs": [
+            [
+              16.0,
+              22.0,
+              "老键盘，新 AI",
+              "Old keyboard, new AI."
+            ],
+            [
+              22.0,
+              28.0,
+              "古董和现代结合的最佳典范",
+              "Old and new, combined."
+            ]
+          ]
+        }
+      ],
+      "font": "PingFang SC"
+    },
+    {
+      "slug": "cat-collar",
+      "name": "CAT AGENT",
+      "cn": "猫猫项圈",
+      "bg_time": 30,
+      "asset": "/Volumes/Feng/_Inbox/muShenzhen/1130/1130_Shiji_Seth/A004_11301347_C128.mov",
+      "cuts": [
+        {
+          "in": 6.0,
+          "out": 20.0,
+          "big": "貓咪 Agent",
+          "subs": [
+            [
+              6.0,
+              13.0,
+              "猫咪 Agent 项圈",
+              "An Agent collar for cats."
+            ],
+            [
+              13.0,
+              20.0,
+              "按它的状态驱动家里的玩具",
+              "It drives toys based on the cat."
+            ]
+          ]
+        },
+        {
+          "in": 26.0,
+          "out": 40.0,
+          "big": "自動運動",
+          "subs": [
+            [
+              26.0,
+              33.0,
+              "睡太久，就让玩具动起来",
+              "Slept too long? Toys start moving."
+            ],
+            [
+              33.0,
+              40.0,
+              "把它从睡觉里叫去运动",
+              "Getting the cat to move."
+            ]
+          ]
+        }
+      ],
+      "font": "PingFang SC"
+    },
+    {
+      "slug": "etadynamics",
+      "name": "ETADYNAMICS",
+      "cn": "谐波执行器",
+      "bg_time": 12,
+      "asset": "/Volumes/Feng/_Inbox/muShenzhen/1130/1130_Shiji_Seth/A004_11301355_C133.mov",
+      "cuts": [
+        {
+          "in": 5.0,
+          "out": 20.0,
+          "big": "ACTUATOR",
+          "subs": [
+            [
+              5.0,
+              10.0,
+              "I'm Lu, engineer at Etadynamics.",
+              "我是 Etadynamics 的工程师 Lu。"
+            ],
+            [
+              10.0,
+              20.0,
+              "This is our actuator — motor plus reducer.",
+              "这是执行器：电机＋减速器。"
+            ]
+          ]
+        },
+        {
+          "in": 86.0,
+          "out": 96.0,
+          "big": "SILENT",
+          "subs": [
+            [
+              86.0,
+              90.0,
+              "Our actuator is silent",
+              "执行器很安静，"
+            ],
+            [
+              90.0,
+              96.0,
+              "and impact resistant.",
+              "而且抗冲击。"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

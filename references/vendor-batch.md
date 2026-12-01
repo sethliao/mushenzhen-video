@@ -5,6 +5,7 @@
 ```bash
 python3 scripts/vendor_batch.py projects/<project>/vendors.json            # 全部
 python3 scripts/vendor_batch.py projects/<project>/vendors.json mutebox    # 单条
+python3 scripts/vendor_batch.py projects/<project>/vendors.json --nocover  # 不要摊主卡
 ```
 
 > 脚本用 Pillow 画字幕，必须用带 Pillow 的解释器：
@@ -33,6 +34,11 @@ python3 scripts/vendor_batch.py projects/<project>/vendors.json mutebox    # 单
 3. 按标点/停顿合成句子，挑 2–3 句当 `cuts`
 
 ⚠️ 这台机器上的 `ffmpeg` 没编 `drawtext/ass`，所以字幕是 **Pillow 画 PNG → qtrle 透明轨 → overlay**，不要再写 `ass=` 滤镜。
+
+## 无卡版本
+
+`--nocover` 跳过摊主卡，直接从口播开始（平台自己抽封面、或你另外配封面时用）。
+输出多一个 `_nocover` 后缀。PaXini 那条用 ffmpeg 直接切掉前 53 帧得到 `..._v5_nocover_46s`。
 
 ## 已出
 

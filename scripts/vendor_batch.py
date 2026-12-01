@@ -22,6 +22,7 @@ BGM = "/Users/seth/000-Studio/20-Assets/Sound/BGM-FMA-CC/05_Electronic-Ambient/N
 W, H, FPS = 1080, 1920, 24
 CARD = 2.0
 END = 2.0
+NOCARD = "--nocover" in sys.argv
 
 
 def run(cmd, **kw):
@@ -141,7 +142,11 @@ def build(vendor, outdir):
              "--force-device-scale-factor=1", f"--window-size={W},{H}",
              "--virtual-time-budget=1200", f"--screenshot={end_png}",
              f"file://{ROOT}/outro/vendor-end.html"])
-        c = os.path.join(work, "p_card.mp4"); still_clip(card_png(vendor, work), c, CARD); parts.append(c)
+        global CARD
+        if NOCARD:
+            CARD = 0.0
+        else:
+            c = os.path.join(work, "p_card.mp4"); still_clip(card_png(vendor, work), c, CARD); parts.append(c)
         for i, cut in enumerate(vendor["cuts"]):
             p = os.path.join(work, f"p_{i}.mp4"); cut_clip(vendor["asset"], cut["in"], cut["out"], p); parts.append(p)
         e = os.path.join(work, "p_end.mp4"); still_clip(end_png, e, END); parts.append(e)
@@ -154,7 +159,8 @@ def build(vendor, outdir):
         total = CARD + sum(c["out"] - c["in"] for c in vendor["cuts"]) + END
         subs = subs_movie(vendor, work, total)
         os.makedirs(outdir, exist_ok=True)
-        out = os.path.join(outdir, f"vendor_{vendor['slug']}_1080x1920.mp4")
+        suffix = "_nocover" if NOCARD else ""
+        out = os.path.join(outdir, f"vendor_{vendor['slug']}{suffix}_1080x1920.mp4")
         run(["ffmpeg", "-v", "error", "-y", "-i", base, "-i", subs, "-stream_loop", "-1", "-i", BGM,
              "-filter_complex",
              f"[0:v][1:v]overlay=0:0:format=auto[vbase];[vbase]format=yuv420p[v];"
@@ -169,7 +175,7 @@ def build(vendor, outdir):
 
 if __name__ == "__main__":
     spec = json.load(open(sys.argv[1], encoding="utf-8"))
-    only = set(sys.argv[2:])
+    only = {a for a in sys.argv[2:] if not a.startswith("--")}
     outdir = spec.get("outdir") or os.path.join(ROOT, "out")
     for v in spec["vendors"]:
         if only and v["slug"] not in only:

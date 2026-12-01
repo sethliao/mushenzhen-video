@@ -55,3 +55,8 @@ alltuu 两个相册（`2aab35cc…` / `57eca55a…`）是登录型 Live Photo �
 - 模板：`outro/cover.html`（改底图 `outro/cover-bg.jpg` + 文案即可）
 - 输出：`06_export/cover_paxini_1080x1920.png`（9:16）+ `cover_paxini_1080x1350.jpg`（4:5，IG 主页）
 - 版式：顶部 `0.005 N` 大数字（绿 + 黑描边）→ 一行英文 + 一行中文 → 中段留人脸和海报 → 底部 PAXINI 帕西尼 + 栏目标签
+
+## 无封面版
+
+- 每个摊：`vendors/vendor_<slug>_nocover_1080x1920.mp4`（`--nocover` 生成）
+- PaXini：`06_export/mushenzhen_banyan_market_paxini_v5_nocover_46s_1080x1920.mp4`（v5 切掉前 53 帧）

@@ -49,3 +49,9 @@ alltuu 两个相册（`2aab35cc…` / `57eca55a…`）是登录型 Live Photo �
   `DSC04359`（涂胶手部特写）`DSC04366`（切割垫上操作）`DSC04514`（Garage 合影）
 - 每条 b-roll 2s，切成 1080×1920 静态帧序列，叠在口播上（V2），大字在其上（V3）
 - 相册原图在 `/Volumes/Feng/_Inbox/muShenzhen/1130/album1|album2`
+
+## 封面
+
+- 模板：`outro/cover.html`（改底图 `outro/cover-bg.jpg` + 文案即可）
+- 输出：`06_export/cover_paxini_1080x1920.png`（9:16）+ `cover_paxini_1080x1350.jpg`（4:5，IG 主页）
+- 版式：顶部 `0.005 N` 大数字（绿 + 黑描边）→ 一行英文 + 一行中文 → 中段留人脸和海报 → 底部 PAXINI 帕西尼 + 栏目标签

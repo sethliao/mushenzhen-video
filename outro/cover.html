@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>cover · paxini</title>
+<style>
+  @font-face{font-family:"Chakra";src:url("../brand/fonts/ChakraPetch-Regular.ttf");font-weight:400}
+  @font-face{font-family:"Chakra";src:url("../brand/fonts/ChakraPetch-Medium.ttf");font-weight:500}
+  @font-face{font-family:"Chakra";src:url("../brand/fonts/ChakraPetch-SemiBold.ttf");font-weight:600}
+  @font-face{font-family:"Chakra";src:url("../brand/fonts/ChakraPetch-Bold.ttf");font-weight:700}
+  :root{--green:#DFFF2F;--ink:#212121;--white:#fff;--gray:#ACC0BF}
+  *{margin:0;padding:0;box-sizing:border-box}
+  html,body{width:1080px;height:1920px;overflow:hidden;background:var(--ink)}
+  body{font-family:"Chakra","PingFang SC",sans-serif;color:var(--white);-webkit-font-smoothing:antialiased}
+  .bg{position:absolute;inset:0;background:url("cover-bg.jpg") center/cover no-repeat}
+  .scrim{position:absolute;inset:0;background:
+     linear-gradient(180deg,rgba(10,10,10,.88) 0%,rgba(10,10,10,.62) 28%,rgba(10,10,10,.12) 50%,rgba(10,10,10,.55) 74%,rgba(10,10,10,.95) 100%)}
+  .edge{position:absolute;left:0;top:0;width:16px;height:100%;background:var(--green)}
+  .eyebrow{position:absolute;left:88px;top:130px;font-size:23px;font-weight:500;letter-spacing:.2em;color:var(--green)}
+  .num{position:absolute;left:78px;top:250px;font-size:186px;font-weight:700;line-height:.9;letter-spacing:-.03em;color:var(--green);-webkit-text-stroke:8px #000;white-space:nowrap}
+  .num small{font-size:120px;letter-spacing:0;margin-left:30px}
+  .sub{position:absolute;left:88px;top:480px;font-size:40px;font-weight:600;letter-spacing:.02em;color:#fff;-webkit-text-stroke:5px #000;paint-order:stroke fill}
+  .desc{position:absolute;left:88px;top:548px;font-size:30px;font-weight:600;color:#fff;letter-spacing:.06em;-webkit-text-stroke:5px #000;paint-order:stroke fill}
+  .brand{position:absolute;left:88px;bottom:250px;font-size:56px;font-weight:700;letter-spacing:-.01em}
+  .brand span{color:var(--green)}
+  .tag{position:absolute;left:88px;bottom:180px;font-size:21px;font-weight:500;letter-spacing:.24em;color:var(--gray)}
+</style>
+</head>
+<body>
+<div class="bg"></div>
+<div class="scrim"></div>
+<div class="edge"></div>
+<div class="eyebrow">UNDER THE BANYAN TREE · 榕树下市集</div>
+<div class="num">0.005<small>N</small></div>
+<div class="sub">THE LIGHTEST TOUCH IT CAN FEEL</div>
+<div class="desc">最轻能感知到的力</div>
+<div class="brand">PAXINI <span>帕西尼</span></div>
+<div class="tag">VENDOR STORY · HARDWARE STREET MARKET</div>
+</body>
+</html>

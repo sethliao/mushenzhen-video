@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>vendor card</title>
+<style>
+  @font-face{font-family:"Chakra";src:url("../brand/fonts/ChakraPetch-Regular.ttf");font-weight:400}
+  @font-face{font-family:"Chakra";src:url("../brand/fonts/ChakraPetch-Medium.ttf");font-weight:500}
+  @font-face{font-family:"Chakra";src:url("../brand/fonts/ChakraPetch-SemiBold.ttf");font-weight:600}
+  @font-face{font-family:"Chakra";src:url("../brand/fonts/ChakraPetch-Bold.ttf");font-weight:700}
+  :root{--green:#DFFF2F;--ink:#212121;--white:#fff;--gray:#ACC0BF}
+  *{margin:0;padding:0;box-sizing:border-box}
+  html,body{width:1080px;height:1920px;overflow:hidden;background:var(--ink)}
+  body{font-family:"Chakra","PingFang SC",sans-serif;color:var(--white)}
+  .bg{position:absolute;inset:0;background-position:center;background-size:cover}
+  .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,14,14,.86) 0%,rgba(14,14,14,.45) 34%,rgba(14,14,14,.72) 68%,rgba(14,14,14,.95) 100%)}
+  .bar{position:absolute;left:0;top:0;width:14px;height:100%;background:var(--green)}
+  .eb{position:absolute;left:84px;top:190px;font-size:22px;font-weight:500;letter-spacing:.2em;color:var(--green)}
+  .name{position:absolute;left:80px;top:760px;width:920px;font-size:110px;font-weight:700;letter-spacing:-.03em;line-height:.92;word-break:break-word}
+  .cn{position:absolute;left:84px;top:920px;font-size:44px;font-weight:600;letter-spacing:.06em;color:var(--green)}
+  .desc{position:absolute;left:84px;top:1000px;width:800px;font-size:26px;font-weight:400;line-height:1.55;color:#EDEDE4}
+  .tag{position:absolute;left:84px;bottom:200px;font-size:20px;font-weight:500;letter-spacing:.24em;color:var(--gray)}
+</style>
+</head>
+<body>
+<div class="bg" id="bg"></div>
+<div class="veil"></div>
+<div class="bar"></div>
+<div class="eb">UNDER THE BANYAN TREE · 榕树下市集</div>
+<div class="name" id="name">VENDOR</div>
+<div class="cn" id="cn"></div>
+<div class="desc" id="desc"></div>
+<div class="tag">VENDOR STORY · HARDWARE STREET MARKET</div>
+<script>
+const p=new URLSearchParams(location.search);
+document.getElementById('bg').style.backgroundImage=`url("${p.get('bg')||''}")`;
+document.getElementById('name').textContent=p.get('name')||'VENDOR';
+document.getElementById('cn').textContent=p.get('cn')||'';
+document.getElementById('desc').innerHTML=p.get('desc')||'';
+</script>
+</body>
+</html>

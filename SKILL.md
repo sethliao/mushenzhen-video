@@ -153,6 +153,15 @@ export {format:"video", resolution:"1080p", fps:24,
 ```
 导出后 `ffprobe` 验宽高/帧数，再抽一帧确认不是黑片。
 
+## 9.5 · 一个摊一条（批量）
+
+```bash
+python3 scripts/vendor_batch.py projects/<project>/vendors.json
+```
+
+卡片 2s → 2–3 段口播 → 片尾 2s，字幕用 Pillow 画（本机 ffmpeg 没有 drawtext/ass）。
+字段与坑：`references/vendor-batch.md`。
+
 ## 铁律
 
 - `#DFFF2F` / `#212121`；品牌名全小写 **mushenzhen**。

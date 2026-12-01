@@ -1,0 +1,177 @@
+{
+  "title": "banyan paxini 45s",
+  "fps": 24,
+  "canvas": [
+    1080,
+    1920
+  ],
+  "hook": {
+    "id": "h0",
+    "assetId": "c54f965054",
+    "in": 0,
+    "out": 2.208,
+    "lines": [],
+    "lines_zh": []
+  },
+  "clips": [
+    {
+      "id": "d1",
+      "mediaRef": "a462ef2342",
+      "assetId": "a462ef2342",
+      "in": 5.12,
+      "out": 9.1,
+      "lines": [
+        "Hi everyone from the world.",
+        "We are PaXini AI."
+      ],
+      "lines_zh": [
+        "大家好。",
+        "我们是帕西尼。"
+      ]
+    },
+    {
+      "id": "d2",
+      "mediaRef": "a462ef2342",
+      "assetId": "a462ef2342",
+      "in": 9.54,
+      "out": 14.6,
+      "lines": [
+        "We do tactile sensors.",
+        "The full-stack tactile solution",
+        "provider for embodied intelligence."
+      ],
+      "lines_zh": [
+        "我们做触觉传感器。",
+        "面向具身智能的",
+        "触觉感知全栈方案商。"
+      ]
+    },
+    {
+      "id": "d3",
+      "mediaRef": "a462ef2342",
+      "assetId": "a462ef2342",
+      "in": 17.24,
+      "out": 21.9,
+      "lines": [
+        "A lot of humanoid robot companies",
+        "all over the world are our clients."
+      ],
+      "lines_zh": [
+        "全球很多机器人公司",
+        "都是我们的客户。"
+      ]
+    },
+    {
+      "id": "d4",
+      "mediaRef": "a462ef2342",
+      "assetId": "a462ef2342",
+      "in": 41.61,
+      "out": 46.1,
+      "lines": [
+        "We develop our own dexterous hands",
+        "fully covered with our tactile matrix."
+      ],
+      "lines_zh": [
+        "我们也做自己的灵巧手，",
+        "整只手铺满触觉矩阵。"
+      ]
+    },
+    {
+      "id": "d5",
+      "mediaRef": "a462ef2342",
+      "assetId": "a462ef2342",
+      "in": 53.66,
+      "out": 56.1,
+      "lines": [
+        "Why wheeled, not bipedal?"
+      ],
+      "lines_zh": [
+        "为什么是轮式，不是双足？"
+      ]
+    },
+    {
+      "id": "d6",
+      "mediaRef": "a462ef2342",
+      "assetId": "a462ef2342",
+      "in": 56.22,
+      "out": 61.2,
+      "lines": [
+        "Because we want our robots",
+        "to work stably in industrial scenarios"
+      ],
+      "lines_zh": [
+        "因为我们希望机器人",
+        "在工业场景里稳定工作。"
+      ]
+    },
+    {
+      "id": "d7",
+      "mediaRef": "a462ef2342",
+      "assetId": "a462ef2342",
+      "in": 93.5,
+      "out": 98.5,
+      "lines": [
+        "The minimum force it can feel",
+        "is around 0.005 newton."
+      ],
+      "lines_zh": [
+        "它能感知的最小力",
+        "大约是 0.005 牛。"
+      ]
+    },
+    {
+      "id": "d8",
+      "mediaRef": "a462ef2342",
+      "assetId": "a462ef2342",
+      "in": 102.6,
+      "out": 106.6,
+      "lines": [
+        "Each sensor collects 16 types",
+        "of force-related information."
+      ],
+      "lines_zh": [
+        "每个传感器能采集",
+        "16 种力相关信息。"
+      ]
+    },
+    {
+      "id": "d9",
+      "mediaRef": "a462ef2342",
+      "assetId": "a462ef2342",
+      "in": 111.76,
+      "out": 114.72,
+      "lines": [
+        "This is our data collection glove."
+      ],
+      "lines_zh": [
+        "这是我们的数据采集手套。"
+      ]
+    },
+    {
+      "id": "d10",
+      "mediaRef": "a462ef2342",
+      "assetId": "a462ef2342",
+      "in": 167.98,
+      "out": 171.98,
+      "lines": [
+        "Four data collection factories in China."
+      ],
+      "lines_zh": [
+        "国内有四个数据采集工厂。"
+      ]
+    },
+    {
+      "id": "d11",
+      "mediaRef": "a462ef2342",
+      "assetId": "a462ef2342",
+      "in": 182.15,
+      "out": 184.3,
+      "lines": [
+        "We sell that data all over the world."
+      ],
+      "lines_zh": [
+        "数据卖到全世界。"
+      ]
+    }
+  ]
+}

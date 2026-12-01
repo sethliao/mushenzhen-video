@@ -1,0 +1,76 @@
+1
+00:00:02,208 --> 00:00:04,663
+Hi everyone from the world.
+
+2
+00:00:04,746 --> 00:00:06,208
+We are PaXini AI.
+
+3
+00:00:06,208 --> 00:00:07,469
+We do tactile sensors.
+
+4
+00:00:07,552 --> 00:00:09,245
+The full-stack tactile solution
+
+5
+00:00:09,328 --> 00:00:11,250
+provider for embodied intelligence.
+
+6
+00:00:11,250 --> 00:00:13,515
+A lot of humanoid robot companies
+
+7
+00:00:13,598 --> 00:00:15,917
+all over the world are our clients.
+
+8
+00:00:15,917 --> 00:00:18,042
+We develop our own dexterous hands
+
+9
+00:00:18,125 --> 00:00:20,417
+fully covered with our tactile matrix.
+
+10
+00:00:20,417 --> 00:00:22,875
+Why wheeled, not bipedal?
+
+11
+00:00:22,875 --> 00:00:24,906
+Because we want our robots
+
+12
+00:00:24,990 --> 00:00:27,875
+to work stably in industrial scenarios
+
+13
+00:00:27,875 --> 00:00:30,663
+The minimum force it can feel
+
+14
+00:00:30,747 --> 00:00:32,875
+is around 0.005 newton.
+
+15
+00:00:32,875 --> 00:00:34,875
+Each sensor collects 16 types
+
+16
+00:00:34,958 --> 00:00:36,875
+of force-related information.
+
+17
+00:00:36,875 --> 00:00:39,833
+This is our data collection glove.
+
+18
+00:00:39,833 --> 00:00:43,833
+Four data collection factories in China.
+
+19
+00:00:43,833 --> 00:00:46,000
+We sell that data all over the world.
+
